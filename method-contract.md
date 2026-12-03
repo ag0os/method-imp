@@ -1,6 +1,6 @@
 # The method's Contract
 
-Word count: 5,743.
+Word count: 5,798.
 
 Agreed by the user 2026-11-05 (the seven questions and the defaults put to them). Revision 4, 2026-11-05, on the user's ruling of the same day: "the method should stand on its own, shouldn't be bounded to any repo or implementation below it." This is the method, implementation agnostic: what any implementation must do, never how. LN-4 is how it changes. Revision 5, 2026-11-19, adds two things on the user's rulings of that day: a failing test first for each new feature obligation (CN-4) and the proof that a check can fail before it is relied on (CK-3). Revision 6, 2026-12-03, changes two things on the user's rulings of 2026-12-02: the failing test first for a new feature obligation is dropped, which restores rule 20 (Standing, CN-4), and the design session of rule 14 is required for every feature (Standing, AG-5).
 
@@ -76,7 +76,7 @@ Proof: record. A feature's record holds the question, the evidence with its revi
 
 Where the user reserved the scope or shape of a change, the agent works it out with them in an editable artifact, asking for options and taking rejections, until both understand what will be built, at the depth the user chose (AG-2). Then the build starts. The artifact becomes the design record. Where a screen is reserved, prototypes go in front of the user.
 
-**Dated 2026-12-03 (revision 6).** The user, 2026-12-02: "rule 14, we need to enforce it". The design session is required for every feature (Standing, rule 14), so the opening condition above ("Where the user reserved the scope or shape of a change") and the Source's "only where" no longer limit this obligation. The rest of this text stands until it is rewritten from the sessions with the user in which the workflow is being found.
+**Dated 2026-12-03 (revision 6).** The user, 2026-12-02: "rule 14, we need to enforce it". The design session is required for every feature (Standing, rule 14), so the opening condition above ("Where the user reserved the scope or shape of a change") and the Source's "only where" no longer limit this obligation, and the proof below is read as widened to match: each feature, and each other change with a reserved scope or shape decision, links its design artifact, whose last state agrees with the obligations the build was given. The session precedes the build, and AG-6's limit on stops during implementation does not make it optional. The rest of this text stands until it is rewritten from the sessions with the user in which the workflow is being found.
 
 **Reason.** This is where the collaboration "ends up being the contract": the user shapes the obligations in something they can change, and leaves understanding them.
 
