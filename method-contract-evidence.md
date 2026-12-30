@@ -41,7 +41,7 @@ Written 2026-11-05 for revision 4, from the ledger as of 2026-11-05 evening.
 - Support: 2026-10-20, the site pilot PR #39 locale-urls (the backbrief caught a wrong design claim before code).
 - Support: 2026-11-05, the app pilot PR #78 mutation-package (2) (the backbrief caught the clean-tree conflict between re-anchor and acceptance before code).
 - Support: 2026-10-15, shift review left (on 37 re-briefed items, misread 0 primary, Contract gaps 18; the method's answer is the backbrief for M and L).
-- Strain, relayed 2026-11-07 (cosmonauts factory-poc trial 2, 2026-10-21): a backbrief costs the coordinator turns, and a decision rule that counts turns penalizes the method's own alignment step; the method's measure is the user's wait (RC-1), not agent turns.
+- Strain, relayed 2026-11-07 (an earlier factory trial, 2026-10-21): a backbrief costs the coordinator turns, and a decision rule that counts turns penalizes the method's own alignment step; the method's measure is the user's wait (RC-1), not agent turns.
 
 ### AG-8 The result is presented so the user can judge it without reading code
 - Revision 3: ledger 2026-10-14 the site pilot #23 (judged from summaries and the dev server, without code).
@@ -53,8 +53,8 @@ Written 2026-11-05 for revision 4, from the ledger as of 2026-11-05 evening.
 ### CN-1 Each repo keeps its Contract as obligations with reasons
 - Revision 3: ledger 2026-10-09 pilot 1 ("MR-n says X, code does Y").
 - Support: 2026-10-15, the app pilot PR #60 contracts-convention (one file per component turned the first collision between two parallel lanes into an agreed order).
-- Support: 2026-10-17, the Jev experiment (the membership question kept 98 of 102 human-accepted obligations and caught 7 of 9 implementation sentences at 0.5).
-- Strain: 2026-10-09, pilot 1 (the membership test is judgment: CSS class names kept as Contract); 2026-10-17, the Jev experiment (asked of the sentence alone it caught 1 of 9; the membership test does not fit configuration components such as CI).
+- Support: 2026-10-17, a labeling experiment (the membership question kept 98 of 102 human-accepted obligations and caught 7 of 9 implementation sentences at 0.5).
+- Strain: 2026-10-09, pilot 1 (the membership test is judgment: CSS class names kept as Contract); 2026-10-17, a labeling experiment (asked of the sentence alone it caught 1 of 9; the membership test does not fit configuration components such as CI).
 - Strain: 2026-10-19, the app pilot PR #74 honeybadger-rake-eager-load (the new Contract file lacks the standard's front matter).
 
 ### CN-3 Pin what the code does, and learn why each fence stands
@@ -68,7 +68,7 @@ Written 2026-11-05 for revision 4, from the ledger as of 2026-11-05 evening.
 - Support: 2026-10-09, pilot 1 (two false obligations caught by review, corrected).
 - Strain: 2026-11-05, the method's Contract (draft, revision 3): nothing in the module, the skill or the contract tool compares a Contract's additions with the agreed id list, and the exhale read is the builder's own, so the failure rule 20 names has no catch today; no pilot has shown it caught or missed. Watch: does the second reader find anything; if not in the pilots, the check alone is the lighter form.
 - Strain: 2026-10-13, pilot 2 (Contract docs conflict when two branches touch one obligation).
-- Relayed 2026-11-07 (cosmonauts factory-poc trial 2, 2026-10-21): both round-2 reviewers flagged that a fix brief writing a new Contract sentence changes the plan the user agreed outside the agreement step. The obligation's answer: a sentence the build or a fix finds enters marked as discovered with its reason (CN-4), and a change to an established obligation is the user's to accept (CN-6); the concern is met by the marks, not by a new rule.
+- Relayed 2026-11-07 (an earlier factory trial, 2026-10-21): both round-2 reviewers flagged that a fix brief writing a new Contract sentence changes the plan the user agreed outside the agreement step. The obligation's answer: a sentence the build or a fix finds enters marked as discovered with its reason (CN-4), and a change to an established obligation is the user's to accept (CN-6); the concern is met by the marks, not by a new rule.
 
 ### CN-5 A production bug enters the Contract first
 - Revision 3: ledger 2026-10-17 the site pilot #32 (a session with no coordinator followed it on a live bug).
@@ -133,7 +133,7 @@ Written 2026-11-05 for revision 4, from the ledger as of 2026-11-05 evening.
 - Revision 3: ledger 2026-10-17 the app pilot health floors (two false results under the changed-scope wording).
 - Support: 2026-10-17, the app pilot PR #70 health-floors (a reviewer's proof produced the merge-base rule; review found two CI-only breaks no local gate could show).
 - Ruled 2026-11-06 (the method's, into CK-2: a required check red on a cause the change did not add is a named gap, presented, merged on the user's word, never under a grant). Was strain: 2026-11-05, the app pilot PR #78 (same note): a required scan went red on an outside event, Rails advisories published that day against a version present on main and production, unrelated to the PR; the same case stands on the site pilot (main red on new advisories). The rule has no standing answer for a required check that fails on a cause the change did not add and the merge base would show if rerun; the checks table's tip-against-merge-base reads at the base's old run. A decision for the user: the method's or each repo's.
-- Strain: 2026-10-17, the app pilot PR #69 carlos-doc-answers (a docs-only PR waited about 11.5 h on the user's turns and on an unrelated red gate).
+- Strain: 2026-10-17, the app pilot PR #69 (a docs-only PR waited about 11.5 h on the user's turns and on an unrelated red gate).
 
 ## 5. Review (RV)
 
@@ -163,7 +163,7 @@ Written 2026-11-05 for revision 4, from the ledger as of 2026-11-05 evening.
 
 ### MG-5 Honest labels
 - Revision 3: ledger 2026-10-15 pilot 2 closed (`fix:` on a defect that never reached the live URL).
-- Support: 2026-10-17, the site pilot #32 (the stranger session titled the PR `fix:` and named the obligation); 2026-10-17, the Jev experiment (shape 6 of 7 from one line of context).
+- Support: 2026-10-17, the site pilot #32 (the stranger session titled the PR `fix:` and named the obligation); 2026-10-17, a labeling experiment (shape 6 of 7 from one line of context).
 - Strain: 2026-11-02, the app pilot PR #75 ruby-409 (titled `fix:` with no production defect behind it, advisories and a version bump; either advisories count as defects for the label or it should have been `refine:`; the app pilot's call, the method's if it recurs). The Standing default of 2026-11-05: labels for advisories follow rule 9 until the case recurs.
 
 ## 7. The record (RC)
